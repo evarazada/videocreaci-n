@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>✝ VIDEOS DE MISAS REGISTRADAS ✝ VIDEOS CRISTIANOS</title>
+<style>
+* { margin: 0; padding: 0; }
+body {
+  background: #FFCC00;
+  font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
+  color: #000;
+  cursor: url('data:image/x-icon;base64,AAACAAEAEBACAAcABQAwAQAAFgAAACgAAAAQAAAAIAAAAAEACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABcAQAAdBUAANwRAAD5JAAA+i0AAP5BAAD/RAAA/z8AAP9HAAD/4QAA/+kAAP/rAAD/7QAA/+8AAP/xAAD/8wAA//UAAP/3AAD/+QAA//sAAP/9AAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAAAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA') 16 16, auto;
+}
+.marquee-top {
+  background: #FF0080;
+  border: 4px ridge #00FFFF;
+  padding: 6px;
+  box-shadow: 0 0 30px #FF0080;
+}
+marquee {
+  font-size: 20px;
+  font-weight: bold;
+  color: #FFFF00;
+  text-shadow: 2px 2px 0 #000, 4px 4px 0 #FF0080;
+}
+blink { animation: blink 0.8s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.header {
+  text-align: center;
+  padding: 15px 10px;
+  background: repeating-linear-gradient(45deg, #FF0080, #FF0080 20px, #00FFFF 20px, #00FFFF 40px);
+  border: 5px ridge #000;
+  margin: 5px 0;
+}
+.header h1 {
+  font-size: 32px;
+  color: #FFFF00;
+  text-shadow: 3px 3px 0 #FF0080, 6px 6px 0 #000, 0 0 30px #FFFF00;
+  letter-spacing: 3px;
+  background: #000;
+  display: inline-block;
+  padding: 5px 12px;
+  border: 3px outset #FF0080;
+}
+.header .subtitle {
+  font-size: 13px;
+  color: #FFFF00;
+  background: #000;
+  display: inline-block;
+  padding: 3px 8px;
+  margin-top: 5px;
+  border: 2px dashed #00FFFF;
+}
+.hit-counter {
+  background: #000;
+  border: 3px inset #FF0080;
+  display: inline-block;
+  padding: 4px 8px;
+  margin: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  color: #00FF00;
+}
+.container { max-width: 1100px; margin: 0 auto; padding: 0 10px; }
+.video-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 12px 0;
+}
+.video-card {
+  background: repeating-linear-gradient(0deg, #000, #000 1px, #FF0080 1px, #FF0080 2px);
+  border: 4px ridge #00FFFF;
+  padding: 8px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(255,0,128,0.4);
+}
+.video-card video {
+  width: 100%;
+  height: auto;
+  border: 3px ridge #FFFF00;
+  display: block;
+  background: #000;
+}
+.video-card h3 {
+  color: #FFFF00;
+  font-size: 13px;
+  margin: 6px 0;
+  text-shadow: 2px 2px 0 #000, 3px 3px 0 #FF0080;
+}
+.video-card .meta {
+  color: #00FFFF;
+  font-size: 10px;
+  font-family: 'Courier New', monospace;
+}
+.video-card .verse {
+  font-size: 10px;
+  color: #00FF00;
+  margin-top: 4px;
+  font-style: italic;
+  text-shadow: 1px 1px 0 #000;
+}
+.verse-box {
+  background: #FFFF00;
+  border: 4px ridge #FF0080;
+  color: #000;
+  padding: 10px;
+  margin: 10px 0;
+  font-style: italic;
+  font-size: 13px;
+}
+.verse-box .ref { display: block; text-align: right; color: #FF0080; font-weight: bold; margin-top: 4px; }
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #000;
+  border-top: 5px ridge #FFFF00;
+  margin-top: 15px;
+  font-size: 11px;
+  color: #888;
+}
+.footer a { color: #00FFFF; }
+.construction {
+  background: repeating-linear-gradient(45deg, #FF0080, #FF0080 10px, #FFFF00 10px, #FFFF00 20px);
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000;
+  margin: 8px 0;
+  border: 3px ridge #00FFFF;
+}
+.back-btn {
+  display: inline-block;
+  background: #000;
+  color: #FFFF00;
+  padding: 6px 15px;
+  border: 3px outset #FF0080;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: 'Comic Sans MS', cursive;
+  margin: 8px 0;
+  font-size: 13px;
+}
+.back-btn:hover { background: #FF0080; color: #FFFF00; }
+.popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  z-index: 10000;
+  justify-content: center;
+  align-items: center;
+}
+.popup-overlay.active { display: flex; }
+.popup-box {
+  background: repeating-linear-gradient(0deg, #FFFF00, #FFFF00 2px, #FF0080 2px, #FF0080 4px);
+  border: 6px ridge #00FFFF;
+  padding: 20px 30px;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 0 80px rgba(255,0,128,0.9), 0 0 80px rgba(0,255,255,0.5);
+  animation: popin 0.4s ease-out;
+}
+@keyframes popin {
+  0% { transform: scale(0) rotate(10deg); }
+  60% { transform: scale(1.1) rotate(-2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+.popup-box h2 { color: #000; font-size: 20px; margin-bottom: 8px; text-shadow: 2px 2px 0 #FFFF00; background: #FF0080; display:inline-block; padding:3px 10px; border:2px outset #FFFF00; }
+.popup-box .verse { color: #000; font-size: 16px; font-style: italic; margin: 12px 0; line-height: 1.4; background: #FFFF00; padding:8px; border:2px dashed #FF0080; }
+.popup-box .reference { color: #000; font-size: 13px; font-weight: bold; background: #00FFFF; display:inline-block; padding:2px 8px; }
+.popup-box .close-btn {
+  background: #FF0080; color: #FFFF00; border: 3px outset #FFFF00;
+  padding: 6px 20px; font-size: 14px; font-weight: bold; cursor: pointer;
+  margin-top: 10px; font-family: 'Comic Sans MS', cursive;
+}
+.popup-box .close-btn:hover { background: #00FFFF; color: #000; }
+.popup-trigger {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  background: #FF0080;
+  color: #FFFF00;
+  border: 3px ridge #00FFFF;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 9998;
+  font-family: 'Comic Sans MS', cursive;
+  animation: pulsar 0.8s infinite;
+}
+@keyframes pulsar { 50% { transform: scale(1.15); background: #000; color: #FF0080; } }
+hr { border: 2px dashed #FF0080; margin: 10px 0; }
+</style>
+</head>
+<body>
+
+<div class="marquee-top">
+<marquee behavior="scroll" direction="left" scrollamount="8" truespeed>
+🎬 VIDEOS DE MISAS REGISTRADAS ✝ "ID POR TODO EL MUNDO Y PREDICAD EL EVANGELIO" — MARCOS 16:15 🎬 ✝
+</marquee>
+</div>
+
+<div class="header">
+  <h1>🎬 VIDEOS DE MISAS REGISTRADAS 🎬</h1>
+  <div class="subtitle">"La Palabra se hizo carne y habitó entre nosotros" — Juan 1:14</div>
+  <br>
+  <div class="hit-counter">⏰ <span id="clock">--:--:--</span></div>
+  <div class="hit-counter">👤 VIENDO: 1,203</div>
+  <a href="index.html" class="back-btn">⬅ INICIO</a>
+  <a href="extractos-misa.html" class="back-btn">📖 EXTRACTOS</a>
+</div>
+
+<div class="container">
+
+  <div class="construction">🎬 TODOS LOS VIDEOS DISPONIBLES — 7 VIDEOS EN TOTAL 🎬</div>
+
+  <div class="verse-box">
+    "Alabad a Jehová, porque él es bueno; porque para siempre es su misericordia."
+    <span class="ref">— Salmo 136:1</span>
+  </div>
+
+  <div class="video-grid" id="videoGrid"></div>
+
+  <div class="verse-box">
+    "Cantad a Jehová cántico nuevo; cantad a Jehová, toda la tierra. Cantad a Jehová, bendecid su nombre."
+    <span class="ref">— Salmo 96:1-2</span>
+  </div>
+
+  <hr>
+
+  <div style="text-align:center; margin:10px 0;">
+    <a href="extractos-misa.html" style="color:#FF0080; font-size:14px; font-weight:bold;">📖 IR A EXTRACTOS DE LA MISA 📖</a>
+    <br><br>
+    <a href="index.html" style="color:#000; font-size:12px;">⬅ VOLVER AL INICIO</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>✝ "Y será predicado este evangelio del reino en todo el mundo" — Mateo 24:14 ✝</p>
+  <br>
+  <a href="index.html">INICIO</a> | <a href="extractos-misa.html">EXTRACTOS</a>
+  <br><br>
+  <p>© 2010 - Ministerios VIDEOS CRISTIANOS</p>
+</div>
+
+<button class="popup-trigger" onclick="showPopup()">🙏 ¡BENDICIÓN! 🙏</button>
+
+<div class="popup-overlay" id="versePopup">
+  <div class="popup-box">
+    <h2>✝ PALABRA DE DIOS ✝</h2>
+    <div style="font-size:36px; margin:5px 0;">🔥</div>
+    <div class="verse" id="popupVerse"></div>
+    <div class="reference" id="popupRef"></div>
+    <br>
+    <button class="close-btn" onclick="closePopup()">🙌 ¡AMÉN! 🙌</button>
+  </div>
+</div>
+
+<script>
+const videoFiles = [
+  'VIDEOS/3EBE63AB-8AD5-4C56-9B24-EF524C88DB6B.mp4',
+  'VIDEOS/copy_2AF0F501-39E9-4CC7-B5DE-460E2BF8B276.mp4',
+  'VIDEOS/copy_5751E238-5DB2-4102-A255-E0DC8216CF7D.mp4',
+  'VIDEOS/copy_B392CEE0-1641-4F74-A504-09A2A701E308.mp4',
+  'VIDEOS/copy_B53A10C1-4CBD-4C6A-A832-D62022BC5A2F.mp4',
+  'VIDEOS/copy_F3B96B1A-FBCC-44DF-B9F4-668018C90F30.mp4',
+  'VIDEOS/copy_FADEF9DB-0B57-4D0A-ADAF-B41051074DB5.mp4',
+];
+
+const titles = [
+  'Mi puta infancia',
+  'pero no me atrevo',
+  'Caracoles',
+  'LOL, qué mal',
+  'no me atrevo',
+  'miedo al fracaso',
+  'no me atrevo',
+];
+
+const verses = [
+  '"Alabad a Jehová, naciones todas." — Salmo 117:1',
+  '"Jehová reina; regocíjese la tierra." — Salmo 97:1',
+  '"Venid, adoremos y postrémonos." — Salmo 95:6',
+  '"Engrandeced a Jehová conmigo." — Salmo 34:3',
+  '"Cantad alegres a Dios." — Salmo 100:1',
+  '"Gustad y ved que es bueno Jehová." — Salmo 34:8',
+  '"Jehová es mi luz y mi salvación." — Salmo 27:1',
+];
+
+const grid = document.getElementById('videoGrid');
+videoFiles.forEach((file, i) => {
+  const card = document.createElement('div');
+  card.className = 'video-card';
+  card.innerHTML = `
+    <video controls preload="metadata" src="${file}"></video>
+    <h3>${titles[i]}</h3>
+    <div class="verse">${verses[i % verses.length]}</div>
+  `;
+  grid.appendChild(card);
+});
+
+const versesPopup = [
+  { t: '"Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."', r: 'Juan 3:16' },
+  { t: '"Todo lo puedo en Cristo que me fortalece."', r: 'Filipenses 4:13' },
+  { t: '"El Señor es mi pastor; nada me faltará."', r: 'Salmo 23:1' },
+  { t: '"Porque yo sé los pensamientos que tengo acerca de vosotros, pensamientos de paz."', r: 'Jeremías 29:11' },
+  { t: '"No temas, porque yo estoy contigo."', r: 'Isaías 41:10' },
+  { t: '"Mas buscad primeramente el reino de Dios."', r: 'Mateo 6:33' },
+  { t: '"De modo que si alguno está en Cristo, nueva criatura es."', r: '2 Corintios 5:17' },
+];
+function getV() { return versesPopup[Math.floor(Math.random() * versesPopup.length)]; }
+function showPopup() { const v = getV(); document.getElementById('popupVerse').textContent = v.t; document.getElementById('popupRef').textContent = '— ' + v.r; document.getElementById('versePopup').classList.add('active'); }
+function closePopup() { document.getElementById('versePopup').classList.remove('active'); }
+setInterval(() => { showPopup(); }, 14000);
+function updateClock() { document.getElementById('clock').textContent = new Date().toLocaleTimeString(); }
+setInterval(updateClock, 1000); updateClock();
+</script>
+
+</body>
+</html>

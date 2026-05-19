@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>✝ EXTRACTOS DE LA MISA ✝ LECTURAS BIBLICAS</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #FFCC00;
+      font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
+      color: #000;
+      cursor: url('data:image/x-icon;base64,AAACAAEAEBACAAcABQAwAQAAFgAAACgAAAAQAAAAIAAAAAEACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABcAQAAdBUAANwRAAD5JAAA+i0AAP5BAAD/RAAA/z8AAP9HAAD/4QAA/+kAAP/rAAD/7QAA/+8AAP/xAAD/8wAA//UAAP/3AAD/+QAA//sAAP/9AAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAAAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA') 16 16, auto;
+    }
+
+    .marquee-top {
+      background: #FF0080;
+      border: 4px ridge #00FFFF;
+      padding: 6px;
+      box-shadow: 0 0 30px #FF0080;
+    }
+
+    marquee {
+      font-size: 20px;
+      font-weight: bold;
+      color: #FFFF00;
+      text-shadow: 2px 2px 0 #000, 4px 4px 0 #FF0080;
+    }
+
+    blink {
+      animation: blink 0.8s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .header {
+      text-align: center;
+      padding: 15px 10px;
+      background: repeating-linear-gradient(45deg, #FF0080, #FF0080 20px, #00FFFF 20px, #00FFFF 40px);
+      border: 5px ridge #000;
+      margin: 5px 0;
+    }
+
+    .header h1 {
+      font-size: 30px;
+      color: #FFFF00;
+      text-shadow: 3px 3px 0 #FF0080, 6px 6px 0 #000, 0 0 30px #FFFF00;
+      letter-spacing: 3px;
+      background: #000;
+      display: inline-block;
+      padding: 5px 12px;
+      border: 3px outset #FF0080;
+    }
+
+    .header .subtitle {
+      font-size: 13px;
+      color: #FFFF00;
+      background: #000;
+      display: inline-block;
+      padding: 3px 8px;
+      margin-top: 5px;
+      border: 2px dashed #00FFFF;
+    }
+
+    .hit-counter {
+      background: #000;
+      border: 3px inset #FF0080;
+      display: inline-block;
+      padding: 4px 8px;
+      margin: 3px;
+      font-family: 'Courier New', monospace;
+      font-size: 11px;
+      color: #00FF00;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    .construction {
+      background: repeating-linear-gradient(45deg, #FF0080, #FF0080 10px, #FFFF00 10px, #FFFF00 20px);
+      padding: 8px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: bold;
+      color: #000;
+      margin: 8px 0;
+      border: 3px ridge #00FFFF;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background: #000;
+      color: #FFFF00;
+      padding: 6px 15px;
+      border: 3px outset #FF0080;
+      font-weight: bold;
+      text-decoration: none;
+      font-family: 'Comic Sans MS', cursive;
+      margin: 8px 0;
+      font-size: 13px;
+    }
+
+    .back-btn:hover {
+      background: #FF0080;
+      color: #FFFF00;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 15px;
+      background: #000;
+      border-top: 5px ridge #FFFF00;
+      margin-top: 15px;
+      font-size: 11px;
+      color: #888;
+    }
+
+    .footer a {
+      color: #00FFFF;
+    }
+
+    hr {
+      border: 2px dashed #FF0080;
+      margin: 15px 0;
+    }
+
+    /* Reading section - text only */
+    .reading {
+      margin: 15px 0;
+    }
+
+    .reading .entry {
+      margin: 20px 0;
+      padding: 15px;
+      background: #FFFF00;
+      border: 3px ridge #FF0080;
+      box-shadow: 0 0 20px rgba(255, 0, 128, 0.2);
+    }
+
+    .reading .entry .label {
+      font-size: 11px;
+      color: #FF0080;
+      font-family: 'Courier New', monospace;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border-bottom: 1px dashed #FF0080;
+      padding-bottom: 4px;
+      margin-bottom: 8px;
+    }
+
+    .reading .entry .text {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #000;
+      text-shadow: none;
+    }
+
+    .reading .entry .ref {
+      display: block;
+      text-align: right;
+      margin-top: 8px;
+      font-size: 12px;
+      color: #FF0080;
+      font-weight: bold;
+    }
+
+    .reading .entry .chapter {
+      display: block;
+      text-align: center;
+      font-size: 18px;
+      color: #000;
+      font-weight: bold;
+      margin: 15px 0 8px 0;
+      letter-spacing: 4px;
+    }
+
+    .divider-text {
+      text-align: center;
+      font-size: 18px;
+      color: #FF0080;
+      margin: 10px 0;
+      letter-spacing: 6px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 22px;
+      color: #000;
+      background: #FF0080;
+      padding: 5px;
+      margin: 15px 0;
+      border: 3px ridge #00FFFF;
+      text-shadow: 2px 2px 0 #FFFF00;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="marquee-top">
+    <marquee behavior="scroll" direction="left" scrollamount="7" truespeed>
+      📖 EXTRACTOS DE LA SANTA MISA ✝ "LA PALABRA DE DIOS ES VIVA Y EFICAZ" — HEBREOS 4:12 📖
+    </marquee>
+  </div>
+
+  <div class="header">
+    <h1>📖 EXTRACTOS DE LA MISA 📖</h1>
+    <div class="subtitle">Fragmentos bíblicos — "Tu palabra es una lámpara a mis pies" Salmo 119:105</div>
+    <br>
+    <div class="hit-counter">⏰ <span id="clock">--:--:--</span></div>
+    <div class="hit-counter">👤 LEYENDO: 631</div>
+    <a href="index.html" class="back-btn">⬅ INICIO</a>
+    <a href="misas-registradas.html" class="back-btn">🎬 VIDEOS</a>
+  </div>
+
+  <div class="container">
+
+    <div class="construction">📜 LECTURAS BIBLICAS — EXTRACTOS DE LA SANTA MISA 📜</div>
+
+    <div class="reading">
+
+      <div class="section-title">✝ PRIMERA LECTURA ✝</div>
+
+      <div class="entry">
+        <div class="label">Lectura de la primera carta del Apóstol San Pablo a los Corintios</div>
+        <div class="chapter">1 CORINTIOS 13</div>
+        <div class="text">
+          mi amor propio es bastante intermitente, si hay una cosa que me preocupa es ser reconocida. Quiero que lo que
+          hago valga la pena, y es el mismo miedo a lq indiferencia lo que me lleva a bloquearme y no hacer nada. Me da
+          miedo el fracaso, y más cuando muchas personas serán testigos de mi cagada. Ya me he humillado mucho
+          publicamente, mi personalidad se basa un poco en ello. Desde pequeña me han señalado, pegado y apartado, si yo
+          misma hago humor de lo que me da miedo nadie podrá hacerme sentir mal. Y en parte es cierto, es muy dificil
+          que alguien me trate como lo hacian antes, pero me siento un chiste constante.<br><br>
+
+          A lo que iba es que cuando imaginarme logrando algo se hace imposible, es mil veces más facil situarme en el
+          fracaso y revolcarme en él. a mi manera estoy logrando algo supongo. sabotearme, imaginar mi muerte y echarme
+          una siesta pensando que estoy enterrada y me tiran flores para que el dia pese menos es mucho más facil que
+          buscar una solucion.
+        </div>
+        <span class="ref">— 1 Corintios 13:1-8</span>
+      </div>
+
+      <div class="divider-text">✝ ✝ ✝</div>
+
+      <div class="entry">
+        <div class="label">Lectura de la segunda carta del Apóstol San Pablo a los Corintios</div>
+        <div class="chapter">2 CORINTIOS 5</div>
+        <div class="text">
+          quisiera echarle polla y morir de una vez, no me atrevo. Pensar en ello me ayuda a dormir, imaginarme bajo
+          tierra. Imagino mi alma abandonando mi cuerpo y ahí por fin consigo respirar profundo. Asocio la muerte a la
+          paz, a dejar de sentir, a dejar de molestar. Pero aunque me refugie en ello no seré capaz de hacerlo nunca,
+          eso me define bastante. Cuando jugaba al mario party me daba miedo pasar el tutorial del minijuego, me sentía
+          segura repitiendo el tutorial porque no podía fracasar. <br><br>
+          También es verdad que nunca llegué a entender del todo
+          el juego, siempre me pierdo en el mapa y cuando consigo ubicarme para llegar a la estrella, la peach de los
+          huevos se adelanta y la estrella spawnea a tomar por el culo. Me siento muy perdida, supongo que el juego va
+          de acumular estrellas y moneditqs pero como coño voy a saber llegar a la estrella si ni siquiera se avanzar 5
+          casillas.
+        </div>
+        <span class="ref">— 2 Corintios 5:17-19</span>
+      </div>
+
+      <div class="divider-text">✝ ✝ ✝</div>
+
+      <div class="entry">
+        <div class="label">Lectura de la primera carta del Apóstol San Pablo a los Corintios</div>
+        <div class="chapter">1 CORINTIOS 11</div>
+        <div class="text">
+          Porque yo recibí del Señor lo que también os he enseñado: Que el Señor Jesús, la noche que fue entregado, tomó
+          pan; y habiendo dado gracias, lo partió, y dijo: Tomad, comed; esto es mi cuerpo que por vosotros es partido;
+          haced esto en memoria de mí.<br><br>
+          Asimismo tomó también la copa, después de haber cenado, diciendo: Esta copa es el nuevo pacto en mi sangre;
+          haced esto todas las veces que la bebiereis, en memoria de mí.<br><br>
+          Porque todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que
+          él venga.
+        </div>
+        <span class="ref">— 1 Corintios 11:23-26</span>
+      </div>
+
+      <div class="section-title">✝ EVANGELIO DEL DIA ✝</div>
+
+      <div class="entry">
+        <div class="label">Lectura del santo Evangelio según San Juan</div>
+        <div class="chapter">JUAN 3</div>
+        <div class="text">
+          quiero morir, a su lado mientras me abraza. Que lo único que sienta sea el peso de su cuerpo sobre mí, su mano
+          sobre mi barriga y su cabeza en mi pecho. Si muero con esa sensación siento que se iría conmigo, su calor y la
+          sensación de ser querida. Como cuando llevas 2 horas viendo tiktok en el baño y ya no sientes las piernas,
+          solo una punzada horrible donde tenias los codos apoyados. La pierna no se mueve pero justo encima de la
+          rodilla tienes dos marcas rojas, dos besitos que duelen que te cagas, las dos huellas que quedan de las 2
+          horas que desperdicié viendo recetas veganas y la marrash super pedo ladrando. que heavy, lo peor es que
+          estaría asi 3 horas más pero tengo el culo hundido y frio, también empiezo a sentir compasión por el
+          mojoncillo que solté, el pobre lleva 2 horas en remojo mirandome el culo, criatura. Que remedio, toca
+          levantarse para sentarme en la silla y volver a entrar en el bucle.<br><br>
+
+
+          Por que coño me salen 40 recetas veganas si mi dieta se basa en salchicas con arroz. Que intensidad dios mio.
+          De primeras no tiene mucho sentido, y ahora leyéndolo otra vez tampoco.<br><br>
+
+          Por algún motivo me inspiró juntar esas dos cosas, lo suficiente como para olvidarme de toda la mierda de mi
+          cabeza y coger el movil para dejarlo por escrito. chica que circo.
+        </div>
+        <span class="ref">— Juan 3:16-18</span>
+      </div>
+
+      <div class="divider-text">✝ ✝ ✝</div>
+
+      <div class="entry">
+        <div class="label">Lectura del santo Evangelio según San Mateo</div>
+        <div class="chapter">MATEO 6</div>
+        <div class="text">
+          y ahora siento que he desperdiciado mi vida, todo este tiempo haciendo una competición, buscando juntar los
+          suficientes puntos para poder contarlos al final del juego, para sumarlos y ver donde he quedado en el
+          ranking, como si fuera un japonés mugroso haciendo la copa champiñón en el Mario kart, el que cuesta 70
+          euros.<br><br>
+
+          Un señor mugroso que solo come ramen y bebe agua de grifo en la misma botella usada de hace 3 meses. Que logró
+          juntar esos 70 euros para ese juego de mierda, ha malgastado su vida (y su dinero lol), por formar parte de
+          una lista de otras 50 personas que igualmente han evadido totalmente su realidad, porque seguramente sea una
+          mierda, y ni si quiera tienen el interés o la fuerza de cambiar eso. Porque su vida es tan miserable que para
+          que luchar, si seguramente no hay forma de mejorarla.<br><br>
+
+          Podrían añadirle medio huevo cocido a su ramen sucio, pero para meterle ese huevo hay que lavar una olla y
+          despejar la vitrocerámica. Hay demasiados pasos de por medio como para que valga la pena ese huevo. Y por eso
+          su vida da puto asco, porque ese huevo significa cambio, significa sacar la mierda del fregadero, porque ya
+          que lavo la olla hedionda con arroz pegado en el fondo lavo los 5 vasos que tengo ahí, y el plato. Y capaz me
+          atrevo a levantar toda la mierda pegada al fregadero. Pero para que hacerlo, aunque limpie el fregadero, toda
+          mi casa sigue llena de basura, igual que mi vida. Por que dejar de fumar, si mi rutina seguirá siendo igual. Y
+          coño, que rico es fumar. Un acto que aunque se que me hace daño, me reconforta, hasta que me toque apagar la
+          colilla y pisarla.<br><br>
+
+          Se que me reconforta un corto tiempo, pero no me apetece cambiarlo. Es cómodo vivir en la mierda, porque
+          asusta menos seguir igual que luchar por ser diferente.<br><br>
+
+          Es algo que he pensado mucho, he estado muy mal por un largo tiempo. No comer, cortarme, llorar. Son cosas que
+          me hacen daño pero me hacían sentir segura, porque estar mal deja de importar cuando te acostumbras.<br><br>
+
+          Y sin darme cuenta he cambiado, dejé todo eso atrás. Poco a poco, con apoyo. Reconforta vivir pensando en esos
+          logros, reconforta dar pasitos hacia eso. Todavía no he logrado nada de esos sueños que tengo ahora, pero
+          tengo amigos y un lugar seguro, algo por lo que la eva de 9 años lloraba cada noche. Llorar por no querer
+          salir de casa, porque no tenia nada fuera. Tampoco tenia nada dentro que me reconfortara, los caracoles, mis
+          padres.<br><br>
+
+          LOS PUTOS CARACOLES, MI PUTO DIARIO, era lo que me hacia sentir alguien. Me hacia sentir que mi vida no era
+          tan asquerosa, y que aunque en el cole me ignoraran o se burlaran de mi, esos putos caracoles dependían de la
+          lechuga que les daba. que heavy.<br><br>
+
+          Unos bichillos que ni tienen fuerza en el esfínter para aguantar la mierda de su barriga me salvaron.
+        </div>
+        <span class="ref">— Mateo 6:33-34</span>
+      </div>
+
+      <div class="section-title">✝ SALMOS ✝</div>
+
+      <div class="entry">
+        <div class="chapter">SALMO 23</div>
+        <div class="text">
+          siento que la gente de mi entorno viviría más tranquila sin mi, pero no me atrevo de alejarme de ellos porque
+          sin ellos no soy nada.
+
+
+          perdon, de verdad, perdon por ser así. me llena de tristeza ver nuestro al rededor, y verte a tí. Siento que
+          te mancho, últimamente solo pienso en lo penosa que me percibo y en lo triste que me siento cada día. Tú cada
+          dia me das un empujoncito, me alumbras el camino para que pueda seguir adelante y cambiar. Me recuerdas cada
+          dia que me quieres y que te parezco una persona que vale la pena, y eso es lo único que me hace incorporarme
+          un poquitito. Tenerte cerca me hace recordar lo que he sido y he hecho cerca tuyo, no solo me haces sentir que
+          merezco estar con alguien, sino con alguien como tú. Que aunque lo hayamos pasado mal, a dia de hoy me apoyas
+          y me haces de pilar para afrontar mi cabeza. <br><br>
+          Se que estos dias te lo he dicho demasiado, pero lo siento. A lo
+          mejor tú no lo percibes así pero me siento una carga. Solo soy capaz de sonreír de verdad cuando tú me sacas
+          la sonrisa. Solo tengo la mente en paz si tu me abrazas, porque solo sentirte cerca me hace creer que soy
+          importante para alguien. Mis amigos y tu sois lo único bueno que siento que tengo.
+        </div>
+        <span class="ref">— Salmo 23:1-4</span>
+      </div>
+
+      <div class="divider-text">✝ ✝ ✝</div>
+
+      <div class="entry">
+        <div class="chapter">SALMO 91</div>
+        <div class="text">
+          me gustaría irme, y llevarme conmigo el recuerdo que pueda tener la gente. No quiero que la gente llore si me
+          voy, no quiero que de acuerden de mi.
+        </div>
+        <span class="ref">— Salmo 91:1-5</span>
+      </div>
+
+      <div class="section-title">✝ ORACION FINAL ✝</div>
+
+      <div class="entry" style="text-align:center; border:4px ridge #00FFFF;">
+        <div class="text" style="font-size:16px;">
+          llevo 2 horas llorando, se me hizo un charquito en el ombligo.
+        </div>
+        <span class="ref">— Mateo 6:9-13</span>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div style="text-align:center; margin:15px 0;">
+      <a href="misas-registradas.html" style="color:#FF0080; font-size:14px; font-weight:bold;">🎬 VER VIDEOS DE MISAS
+        REGISTRADAS 🎬</a>
+      <br><br>
+      <a href="index.html" style="color:#000; font-size:12px;">⬅ VOLVER AL INICIO</a>
+    </div>
+
+    <div style="text-align:center; margin:10px 0;">
+      <table align="center" style="border:2px ridge #FF0080; background:#FFFF00; padding:6px;">
+        <tr>
+          <td style="font-size:10px; font-family:'Courier New',monospace; color:#000; text-align:center;">
+            ✝ JUAN 14:6 ✝<br>
+            YO SOY EL CAMINO,<br>
+            Y LA VERDAD, Y LA VIDA
+          </td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p>✝ "Lámpara es a mis pies tu palabra, y lumbrera a mi camino" — Salmo 119:105 ✝</p>
+    <br>
+    <a href="index.html">INICIO</a> | <a href="misas-registradas.html">VIDEOS</a>
+    <br><br>
+    <p>© 2010 - Ministerios VIDEOS CRISTIANOS</p>
+  </div>
+
+  <script>
+    function updateClock() { document.getElementById('clock').textContent = new Date().toLocaleTimeString(); }
+    setInterval(updateClock, 1000); updateClock();
+  </script>
+
+</body>
+
+</html>
